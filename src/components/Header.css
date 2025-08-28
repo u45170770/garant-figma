@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header {
+    background: white;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  
+  .header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 4rem;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 0.5rem;
+  }
+  
+  .logo-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #1e3a8a;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .logo-icon span {
+    color: white;
+    font-weight: 700;
+    font-size: 1.25rem;
+  }
+  
+  .logo-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #111827;
+  }
+  
+  .nav-desktop {
+    display: none;
+    gap: 2rem;
+  }
+  
+  .nav-link {
+    text-decoration: none;
+    color: #6b7280;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-link:hover,
+  .nav-link.active {
+    color: #1e3a8a;
+  }
+  
+  .header-actions {
+    display: none;
+    gap: 1rem;
+  }
+  
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+  }
+  
+  .menu-toggle span {
+    width: 1.5rem;
+    height: 2px;
+    background-color: #374151;
+    transition: all 0.3s ease;
+  }
+  
+  .nav-mobile {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 0;
+    border-top: 1px solid #e5e7eb;
+    gap: 0.5rem;
+  }
+  
+  .nav-link-mobile {
+    text-decoration: none;
+    color: #6b7280;
+    font-weight: 500;
+    padding: 0.75rem 0;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-link-mobile:hover,
+  .nav-link-mobile.active {
+    color: #1e3a8a;
+  }
+  
+  .icon {
+    margin-right: 0.5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .nav-desktop {
+      display: flex;
+    }
+  
+    .header-actions {
+      display: flex;
+    }
+  
+    .menu-toggle {
+      display: none;
+    }
+  }
+  
